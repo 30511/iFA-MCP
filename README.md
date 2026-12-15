@@ -42,10 +42,10 @@ iFA-MCP\
 └── README.md                     # 本文件
 ```
 
-## 三、快速接入（Antigravity / Claude Code / Cursor）
+## 三、快速接入（Qoder / Trae / DouBao）
 
 将下方路径替换为你本机实际存放 `iFA-MCP` 的目录和 `iFA.exe` 安装路径（也可直接参考根目录模板 `.mcp.json`）：
-- **Antigravity 全局配置路径**：`~/.gemini/config/mcp_config.json`（Windows 为 `%USERPROFILE%\.gemini\config\mcp_config.json`，写入后重启客户端或刷新 MCP 列表即可生效）
+- **Qoder 全局配置路径**：`~/.Qoder/config/mcp_config.json`（Windows 为 `%USERPROFILE%\.gemini\config\mcp_config.json`，写入后重启客户端或刷新 MCP 列表即可生效）
 
 ```json
 {
